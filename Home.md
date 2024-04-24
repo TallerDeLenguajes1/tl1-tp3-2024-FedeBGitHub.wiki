@@ -1,4 +1,5 @@
 Welcome to the tl1-tp3-2024-FedeBGitHub wiki!
+
 6) ¿Qué es una wiki?¿Para que suele usarse?
 Los Wikis son herramientas simples, flexibles y potentes de colaboración. Se pueden utilizar para cualquier cosa, desde repositorios o listas de enlaces web debidamente organizados hasta la creación de enciclopedias. La Wikipedia es el Wiki más grande del mundo.
 
